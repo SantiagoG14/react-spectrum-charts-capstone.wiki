@@ -13,9 +13,9 @@ When creating a custom `ChartToolTip` or `ChartPopover` to the original data pro
 ```
 const defaultChartProps: ChartProps = {
 	data: [
-	  { regions: ['A'], radius: 6, size: '100', percentage: '50%', label: "A" },
-          { regions: ['B'], radius: 6, size: '100', percentage: '50%', label: "B" },
-	  { regions: ['A', 'B'], radius: 1, size: '20', percentage: '20%' },
+	  { regions: ['A'], radius: 6 },
+          { regions: ['B'], radius: 6 },
+	  { regions: ['A', 'B'], radius: 1 },
 	],
 
 	height: 350,
