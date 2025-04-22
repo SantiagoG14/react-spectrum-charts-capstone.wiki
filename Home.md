@@ -6,11 +6,11 @@ The `Venn` component is used to display a Venn diagram. You can define tooltips 
 
 When creating a custom `ChartToolTip` or `ChartPopover` to the original data provided will be available in `datum.table_data`. This is because of the transformations required to render the Venn diagram. 
 
-When inputting your data, you can see there are two components: 
-* The circles: the objects in the data array with the series of length 1, the metric field will determine the size of the circle.
-* The intersections: the objects in the data array with a series of length greater than one describe the relationship between the circles. The metric in this case is how much overlap the circles have
+When inputting your data, there are two components: 
+* **The circles**: the objects in the data array with the series of length 1, the metric field will determine the size of the circle.
+* **The intersections**: the objects in the data array with a series of length greater than one describe the relationship between the circles. The metric in this case is how much overlap the circles have
 
-Take a look at how the relationship between circles A and B are set up down below
+Take a look at how the relationship between circles A and B is set up down below
 
 
 ## Examples
