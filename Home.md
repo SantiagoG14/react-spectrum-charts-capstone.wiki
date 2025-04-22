@@ -22,9 +22,9 @@ Take a look at how the relationship between circles A and B is set up below
 ```
 const defaultChartProps: ChartProps = {
 	data: [
-	  { regions: ['A'], radius: 6 },
-          { regions: ['B'], radius: 6 },
-	  { regions: ['A', 'B'], radius: 1 },
+	  { regions: ['A'], size: 6 },
+          { regions: ['B'], size: 6 },
+	  { regions: ['A', 'B'], size: 1 },
 	],
 
 	height: 350,
@@ -35,7 +35,7 @@ const BasicVennStory: StoryFn<VennProps> = (args) => {
   const chartProps = useChartProps({ ...defaultChartProps });
   return (
         <Chart {...chartProps} debug>
-	  <Venn {...args} orientation={Math.PI / 2} metric="radius" setField="regions">
+	  <Venn {...args} orientation={Math.PI / 2} setField="regions">
 	</Chart>
    );
 };
