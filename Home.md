@@ -10,7 +10,7 @@ When inputting your data, there are two components:
 * **The circles**: the objects in the data array with the series of length 1, the metric field will determine the size of the circle.
 * **The intersections**: the objects in the data array with a series of length greater than one describe the relationship between the circles. The metric in this case is how much overlap the circles have
 
-Take a look at how the relationship between circles A and B is set up down below
+Take a look at how the relationship between circles A and B is set up below
 
 
 ## Examples
@@ -44,13 +44,12 @@ const BasicVennStory: StoryFn<VennProps> = (args) => {
 
 ## Props
 
-<
 name | type | default | description
 -- | -- | -- | --
 children | ChartTooltip \| ChartPopover \| – | Optional elements that can be rendered within the chart.
-color | string | 'series' | The key in the data that defines what color that bar will be. This is not a color value itself but rather the key in the data that will map to the colors scale.For example: A stacked bar chart that has a different color for each operating system, `color` would be set to the name of the key in the data that defines which operating system it is (color="operatingSystem").
-orientation | number | 0 | orientation of the diagram in polar coordinates.
+orientation | number | 0 | orientation of the diagram in radians.
 setField | string | 'sets' | key in data that is used for reading the sets of the Venn.
+metric | string | 'size' | key in data that is used for the size of the circles or the size of the overlap between the circles.
 label | string | 'label' | key in data that is used for labels inside the sets and intersections.
 style | ` { fontSize?: number; color?: string; intersectionFill?: string \| undefined; fontWeight?: "normal" \| "lighter" \| "bolder" \| undefined; padding?: number \| undefined; } \| undefined ` | `{ fontSize: 16, padding: 0, fontWeight: 'normal', intersectionFill: 'static-blue', color: 'white', }` | Optional styles for venn diagram
 
