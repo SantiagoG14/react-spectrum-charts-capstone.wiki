@@ -4,7 +4,10 @@ Welcome to the React-Spectrum-Charts-Capstone wiki!
 
 The `Venn` component is used to display a Venn diagram. You can define tooltips and on-click popovers using the `ChartToolTip` and `ChartPopover` components, respectively, as children. The Venn diagram does not aggregate any data, you need to describe the relationship between the sets.
 
+## Adding tooltips and popovers
 When creating a custom `ChartToolTip` or `ChartPopover` to the original data provided will be available in `datum.table_data`. This is because of the transformations required to render the Venn diagram. 
+
+## Inputting data
 
 When inputting your data, there are two components: 
 * **The circles**: the objects in the data array with the series of length 1, the metric field will determine the size of the circle.
