@@ -10,8 +10,8 @@ When creating a custom `ChartToolTip` or `ChartPopover` to the original data pro
 ## Inputting data
 
 When inputting your data, there are two components: 
-* **The circles**: the objects in the data array with the series of length 1, the metric field will determine the size of the circle.
-* **The intersections**: the objects in the data array with a series of length greater than one describe the relationship between the circles. The metric in this case is how much overlap the circles have
+* **The circles**: the objects in the data array with the "setField" of length 1, the metric field will determine the size of the circle.
+* **The intersections**: the objects in the data array with a "setField" of length greater than one describe the relationship between the circles. The metric in this case is how much overlap the circles have
 
 Take a look at how the relationship between circles A and B is set up below
 
