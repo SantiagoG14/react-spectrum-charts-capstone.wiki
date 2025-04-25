@@ -51,7 +51,7 @@ name | type | default | description
 -- | -- | -- | --
 children | ChartTooltip \| ChartPopover \| – | Optional elements that can be rendered within the chart.
 orientation | number | 0 | orientation of the diagram in radians.
-setField | string | 'sets' | key in data that is used for reading the sets of the Venn.
+color | string | 'sets' | key in data that is used for reading the sets of the Venn.
 metric | string | 'size' | key in data that is used for the size of the circles or the size of the overlap between the circles.
 label | string | 'label' | key in data that is used for labels inside the sets and intersections.
 style | ` { fontSize?: number; color?: string; intersectionFill?: string \| undefined; fontWeight?: "normal" \| "lighter" \| "bolder" \| undefined; padding?: number \| undefined; } \| undefined ` | `{ fontSize: 16, padding: 0, fontWeight: 'normal', intersectionFill: 'static-blue', color: 'white', }` | Optional styles for venn diagram
