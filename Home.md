@@ -35,7 +35,7 @@ const BasicVennStory: StoryFn<VennProps> = (args) => {
   const chartProps = useChartProps({ ...defaultChartProps });
   return (
         <Chart {...chartProps} debug>
-	  <Venn {...args} orientation={Math.PI / 2} color="regions">
+	  <Venn {...args} color="regions" />
 	</Chart>
    );
 };
