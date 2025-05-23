@@ -34,7 +34,7 @@ const defaultChartProps: ChartProps = {
 const BasicVennStory: StoryFn<VennProps> = (args) => {
   const chartProps = useChartProps({ ...defaultChartProps });
   return (
-        <Chart {...chartProps} debug>
+        <Chart {...chartProps} config={{ autosize: { type: 'pad' } }} debug>
 	  <Venn {...args} color="regions" />
 	</Chart>
    );
